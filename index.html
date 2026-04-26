@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Terrasse Bistro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="hero">
+            <h1>Welcome to La Terrasse</h1>
+            <p>Your favorite bistro in Maisons-Laffitte</p>
+        </div>
+    </header>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <ul>
+            <li>Dish 1</li>
+            <li>Dish 2</li>
+            <li>Dish 3</li>
+        </ul>
+    </section>
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="images">
+            <img src="image1.jpg" alt="Dish 1">
+            <img src="image2.jpg" alt="Dish 2">
+            <img src="image3.jpg" alt="Dish 3">
+        </div>
+    </section>
+    <section id="reservation">
+        <h2>Make a Reservation</h2>
+        <form id="reservation-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="date" name="date" required>
+            <input type="time" name="time" required>
+            <button type="submit">Reserve</button>
+        </form>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
